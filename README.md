@@ -2,10 +2,6 @@
 
 MAIN is a framework for improving instruction-following capabilities of Large Language Models (LLMs) through mutual alignment training. The approach iteratively trains forward (instruction-to-response) and reverse (response-to-instruction) models to generate high-quality synthetic instruction-response pairs for instruction tuning.
 
-## Project Status
-
-This project is currently in active development.
-
 ## Features
 
 - **Mutual Alignment Training**: Iteratively train forward and reverse models to improve data quality
