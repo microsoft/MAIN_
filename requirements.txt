@@ -16,7 +16,7 @@ sentencepiece
 tiktoken
 protobuf
 matplotlib>=3.7.0
-numpy<2.0.0
+numpy<3.0.0
 pandas>=2.0.0
 
 # Web server - Updated for security
