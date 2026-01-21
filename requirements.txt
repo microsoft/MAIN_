@@ -30,7 +30,7 @@ omegaconf
 packaging
 pyyaml
 pydantic>=2.0.0,<=2.10.6
-tyro<0.9.0
+tyro<1.1.0
 tqdm>=4.66.0
 
 # Media processing
