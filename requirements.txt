@@ -21,7 +21,7 @@ pandas>=2.0.0
 
 # Web server - Updated for security
 uvicorn>=0.32.0
-fastapi>=0.115.0
+fastapi>=0.136.0
 sse-starlette
 
 # Utilities
